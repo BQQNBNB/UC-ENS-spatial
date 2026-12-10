@@ -58,7 +58,7 @@ Histological validation: `scripts/make_histo_package.py`, `make_ganglion_crops.p
 
 ## Notes
 
-- Absolute paths in the scripts point to the original working directory; adjust the `ROOT` constant at the top of each script.
+- Scripts resolve their root as `UC_ENS_ROOT` (environment variable) or the repository folder, so no path editing is needed. Data are expected under `data/` and derived tables are written to `work/`.
 - Figures are drawn at 600 dpi and 180 mm width; panel letters and fonts follow the journal style.
 - The `work/` and `data/` directories are not tracked.
 
