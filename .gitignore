@@ -1,0 +1,9 @@
+data/
+work/
+*.h5
+*.h5ad
+*.parquet
+*.png
+*.pdf
+__pycache__/
+.DS_Store
