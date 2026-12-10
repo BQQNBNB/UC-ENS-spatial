@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+matplotlib==3.9.2
+statsmodels==0.14.2
+anndata==0.10.8
+scanpy==1.10.2
+pyarrow==17.0.0
+Pillow==10.4.0
+PyMuPDF==1.24.10
+openpyxl==3.1.5
